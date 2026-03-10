@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SMS Biriyani</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-utensils me-2" style="color: #ff6b35;"></i>
+                <span style="color: #ff6b35; font-weight: bold;">SMS Biriyani</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                title="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="order.html">Order</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Header -->
+    <section class="py-5 bg-warning text-white" style="margin-top: 56px;">
+        <div class="container">
+            <h1 class="text-center mb-3"><i class="fas fa-envelope me-2"></i>Contact Us</h1>
+            <p class="text-center lead">We'd Love to Hear From You</p>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="row">
+                        <div class="col-md-4 mb-4 text-center">
+                            <div class="contact-card bg-light p-4 rounded">
+                                <i class="fas fa-map-marker-alt text-warning fa-3x mb-3"></i>
+                                <h5>Address</h5>
+                                <p>Malayambakkam, Chennai,<br>Tamil Nadu</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4 text-center">
+                            <div class="contact-card bg-light p-4 rounded">
+                                <i class="fas fa-phone text-warning fa-3x mb-3"></i>
+                                <h5>Phone</h5>
+                                <p>090036 66853</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-4 text-center">
+                            <div class="contact-card bg-light p-4 rounded">
+                                <i class="fas fa-clock text-warning fa-3x mb-3"></i>
+                                <h5>Timings</h5>
+                                <p>Open until 11:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="card p-4">
+                        <h2 class="text-center mb-4">Send Us a Message</h2>
+                        <form id="contactForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="name" class="form-label">Name</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="email" class="form-label">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <label for="phone" class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="subject" class="form-label">Subject</label>
+                                <input type="text" class="form-control" id="subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="message" class="form-label">Message</label>
+                                <textarea class="form-control" id="message" rows="5" required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-warning btn-lg">Send Message</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Map -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-2"><i class="fas fa-map-marker-alt text-danger me-2"></i>Find Us on Map</h2>
+            <p class="text-center text-muted mb-5">Visit us at Malayambakkam, Chennai</p>
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="ratio ratio-16x9 rounded shadow">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62183.87719757467!2d80.02833!3d12.96916!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525f2fa3f40c33%3A0x7b5a0e9b6e9c8d5e!2sMalayambakkam%2C%20Chennai%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1234567890"
+                            allowfullscreen="" loading="lazy" class="border-0 rounded"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Order Button -->
+    <section class="py-5 bg-warning text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h3 class="mb-4"><i class="fab fa-whatsapp me-2"></i>Order on WhatsApp</h3>
+                    <p class="lead mb-4">Quick and easy ordering through WhatsApp</p>
+                    <a href="https://wa.me/919003666853?text=Hello%2C%20I%20want%20to%20order%20Chicken%20Biriyani"
+                        class="btn btn-success btn-lg mb-3">
+                        <i class="fab fa-whatsapp me-2"></i>Order Now on WhatsApp
+                    </a>
+                    <p class="small">Click to start your order with a pre-filled message</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5><i class="fas fa-utensils me-2"></i>SMS Biriyani</h5>
+                    <p class="mb-3">Authentic South Indian Biriyani in Chennai. Experience the taste of tradition with
+                        every bite.</p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="https://wa.me/919003666853" title="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html"><i class="fas fa-home me-2"></i>Home</a></li>
+                        <li class="mb-2"><a href="menu.html"><i class="fas fa-book-open me-2"></i>Menu</a></li>
+                        <li class="mb-2"><a href="about.html"><i class="fas fa-info-circle me-2"></i>About</a></li>
+                        <li class="mb-2"><a href="contact.html"><i class="fas fa-envelope me-2"></i>Contact</a></li>
+                        <li class="mb-2"><a href="gallery.html"><i class="fas fa-images me-2"></i>Gallery</a></li>
+                        <li class="mb-2"><a href="order.html"><i class="fas fa-shopping-cart me-2"></i>Order</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <p class="mb-2"><i class="fas fa-map-marker-alt me-2"></i>Malayambakkam, Chennai, Tamil Nadu</p>
+                    <p class="mb-2"><i class="fas fa-phone me-2"></i>090036 66853</p>
+                    <p class="mb-2"><i class="fas fa-clock me-2"></i>Open until 11:30 PM</p>
+                    <p class="mb-2"><i class="fas fa-envelope me-2"></i>info@smsbiriyani.com</p>
+                </div>
+            </div>
+            <hr class="bg-white my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2026 SMS Biriyani. All rights reserved. Made with <i
+                        class="fas fa-heart text-danger"></i> in Chennai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
